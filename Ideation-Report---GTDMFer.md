@@ -47,3 +47,23 @@ GTDMFer is a daily routine minder:  accessible from any browser, on any device -
 | 3  | Evernote  | - Digital Journal Replacement  - Great at handling relational information  | - Requires it's own habit to keep operational - Subscription for premium features  |  https://evernote.com/ |
 | 4  | Productive  | - Beautiful Interface - iOS simplified data entry |  - Without an iOS device, you can't access the features or your data | http://productiveapp.io/  |
 | 5  | Habit List  | - Push Notifications to keep on track - iOS simplified data entry | - Without an iOS device, you can't access the features or your data  |  https://habitlist.com/ |
+
+
+
+### Relevant References
+
+Books about Habits
+1. https://www.goodreads.com/book/show/12609433-the-power-of-habit
+1. https://www.goodreads.com/book/show/22889767-better-than-before
+
+Market Survey
+
+1. https://todoist.com
+1. https://evernote.com/
+1. http://productiveapp.io/
+1.  https://habitlist.com/
+
+GTDMFer Git:  Design, Code and Development
+https://github.com/claudette401/gtdmfer
+GTDMFer Deployed: 
+https://gtdmfer.com
